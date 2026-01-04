@@ -1,0 +1,32 @@
+{
+  "name": "llm-chaos-testing",
+  "version": "1.0.0",
+  "description": "Chaos testing framework for AI systems using Azure OpenAI - Built for QA Engineers",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/examples/orderExtractionExample.js",
+    "dev": "ts-node src/examples/orderExtractionExample.ts"
+  },
+  "keywords": [
+    "chaos-testing",
+    "ai-testing",
+    "azure-openai",
+    "qa-automation",
+    "llm-testing"
+  ],
+  "author": "QA Engineering Team",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.77.3",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
